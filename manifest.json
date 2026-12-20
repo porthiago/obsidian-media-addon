@@ -1,0 +1,43 @@
+{
+  "id": "com.porthiago.obsidian-media",
+  "version": "1.0.0",
+  "name": "Minha Mídia (Obsidian)",
+  "description": "Catálogos gerados da minha base de mídia: Continuar, Top, Reassistir e Para ver.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "continuar",
+      "name": "Continuar"
+    },
+    {
+      "type": "movie",
+      "id": "top_filmes",
+      "name": "Top Filmes"
+    },
+    {
+      "type": "series",
+      "id": "top_series",
+      "name": "Top Séries"
+    },
+    {
+      "type": "series",
+      "id": "reassistir",
+      "name": "Reassistir"
+    },
+    {
+      "type": "series",
+      "id": "para_ver",
+      "name": "Para ver"
+    }
+  ]
+}
