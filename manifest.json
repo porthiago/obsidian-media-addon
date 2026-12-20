@@ -21,13 +21,23 @@
     },
     {
       "type": "movie",
-      "id": "top_filmes",
-      "name": "Top Filmes"
+      "id": "foco_filmes",
+      "name": "Foco - Filmes"
     },
     {
       "type": "series",
-      "id": "top_series",
-      "name": "Top Séries"
+      "id": "foco_series",
+      "name": "Foco - Séries"
+    },
+    {
+      "type": "movie",
+      "id": "leve_filmes",
+      "name": "Leve - Filmes"
+    },
+    {
+      "type": "series",
+      "id": "leve_series",
+      "name": "Leve - Séries"
     },
     {
       "type": "series",
