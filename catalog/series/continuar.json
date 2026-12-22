@@ -28,6 +28,12 @@
       "description": "A band of mutants use their uncanny gifts to protect a world that hates and fears them; they're challenged like never before, forced to face a dangerous and unexpected new future."
     },
     {
+      "id": "tt37182080",
+      "type": "series",
+      "name": "Go for It, Nakamura-kun!!",
+      "poster": "https://images.metahub.space/poster/small/tt37182080/img"
+    },
+    {
       "id": "tt0159172",
       "type": "series",
       "name": "Kidou Senshi Gundam",
@@ -40,6 +46,18 @@
       "name": "Lodoss-tou Senki",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207-B2lxEFGigYgd.png",
       "description": "Created from the aftermath of the last great battle of the gods, Lodoss and its kingdoms have been plagued by war for thousands of years. As a quiet peace and unity finally become foreseeable over the land, an unknown evil begins to stir. An ancient witch has awakened, bent on preserving the island of Lodoss by creating political unbalance throughout the many kingdoms and keeping any one from maintaining central control. Only a mixed-race party of six young champions, led by the young warrior Parn, stand between this new threat and Lodoss' descent back into the darkness of war and destruction. \n\n(Source: Anime News Network)"
+    },
+    {
+      "id": "tt1671144",
+      "type": "series",
+      "name": "The Beast Player Erin",
+      "poster": "https://live.metahub.space/poster/small/tt1671144/img"
+    },
+    {
+      "id": "tt0052520",
+      "type": "series",
+      "name": "The Twilight Zone",
+      "poster": "https://images.metahub.space/poster/small/tt0052520/img"
     }
   ]
 }
