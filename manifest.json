@@ -2,7 +2,7 @@
   "id": "com.porthiago.obsidian-media",
   "version": "1.0.0",
   "name": "Minha Mídia (Obsidian)",
-  "description": "Catálogos gerados da minha base de mídia: Continuar, Foco, Reassistir e linhas de projeto.",
+  "description": "Catálogos gerados da minha base de mídia: Continuar, Top, Reassistir e linhas de projeto.",
   "resources": [
     "catalog"
   ],
@@ -23,7 +23,7 @@
     {
       "type": "Mix",
       "id": "foco",
-      "name": "Foco"
+      "name": "Top"
     },
     {
       "type": "series",
