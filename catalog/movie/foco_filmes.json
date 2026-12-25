@@ -8,6 +8,12 @@
       "description": "A cyborg policewoman and her partner hunt a mysterious and powerful hacker called the Puppet Master."
     },
     {
+      "id": "tt27449259",
+      "type": "movie",
+      "name": "Twin Peaks",
+      "poster": "https://imgs.search.brave.com/nbhu2fEgVlVlir2tW7QDspMmlqA-l4Ejpn1qF7jFzCM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1QlpHRmxaVEl6/TkRVdE1qSmlaUzAw/T1dWaUxUazFaREF0/Tm1ReU9ESmlOamMx/WVdJelhrRXlYa0Zx/Y0djQC5qcGc"
+    },
+    {
       "id": "tt19500164",
       "type": "movie",
       "name": "Nimona",
@@ -62,13 +68,6 @@
       "name": "Suzume",
       "poster": "https://m.media-amazon.com/images/M/MV5BODhkNDhmNzktODFmMC00NDZiLWEzN2UtY2YwYzgzYTVlMWZmXkEyXkFqcGc@._V1_SX300.jpg",
       "description": "A modern action adventure road story where a 17-year-old girl named Suzume helps a mysterious young man close doors from the other side that are releasing disasters all over in Japan."
-    },
-    {
-      "id": "tt0113799",
-      "type": "movie",
-      "name": "Memories",
-      "poster": "https://m.media-amazon.com/images/M/MV5BNmMzOTVhNjAtMmIxYS00NzA0LWFmNzYtMTQ0NjYwMjlkMzM0XkEyXkFqcGc@._V1_SX300.jpg",
-      "description": "A freighter crew responds to a distress call from a station run by an AI opera diva. The AI manipulates life support, VR, and nanosystems, posing dangers the crew must overcome to survive."
     }
   ]
 }
