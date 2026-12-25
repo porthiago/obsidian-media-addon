@@ -16,14 +16,14 @@
   ],
   "catalogs": [
     {
-      "type": "series",
-      "id": "continuar",
-      "name": "Continuar"
-    },
-    {
       "type": "Mix",
       "id": "foco",
       "name": "Top"
+    },
+    {
+      "type": "series",
+      "id": "continuar",
+      "name": "Continuar"
     },
     {
       "type": "series",
