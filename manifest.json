@@ -8,7 +8,8 @@
   ],
   "types": [
     "movie",
-    "series"
+    "series",
+    "Mix"
   ],
   "idPrefixes": [
     "tt"
@@ -20,12 +21,12 @@
       "name": "Continuar"
     },
     {
-      "type": "movie",
+      "type": "Mix",
       "id": "foco",
       "name": "Foco"
     },
     {
-      "type": "movie",
+      "type": "Mix",
       "id": "leve",
       "name": "Leve"
     },
@@ -40,7 +41,7 @@
       "name": "Para ver"
     },
     {
-      "type": "movie",
+      "type": "Mix",
       "id": "anger",
       "name": "Discovering Anger"
     }
