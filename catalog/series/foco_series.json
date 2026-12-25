@@ -22,6 +22,12 @@
       "description": "Rubber-bodied dreamer Monkey D. Luffy gathers an eclectic pirate crew and braves the perilous Grand Line, battling tyrants and monsters to claim the legendary \"One Piece\" and become King of the Pirates."
     },
     {
+      "id": "tt0221735",
+      "type": "series",
+      "name": "Cardcaptor Sakura - Clear Card",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTc0OTVhM2YtZDk3YS00ODAzLTgyMWQtMmExNTgyODc4ODBmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
       "id": "tt0432232",
       "type": "series",
       "name": "The Century of the Self",
@@ -29,17 +35,18 @@
       "description": "A documentary about the rise of psychoanalysis as a powerful means of persuasion for both governments and corporations."
     },
     {
-      "id": "tt0221735",
-      "type": "series",
-      "name": "Cardcaptor Sakura - Clear Card",
-      "poster": "https://m.media-amazon.com/images/M/MV5BOTc0OTVhM2YtZDk3YS00ODAzLTgyMWQtMmExNTgyODc4ODBmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-    },
-    {
       "id": "tt1690397",
       "type": "series",
       "name": "Tomorrow's Joe",
       "poster": "https://m.media-amazon.com/images/M/MV5BYjhiZTU3YWYtNDZjMy00MDVmLTgzOWItMDBmNGVkYmVmOWUwXkEyXkFqcGc@._V1_SX300.jpg",
       "description": "Joe, a teenage orphan living in the slums of the Doya streets, meets Danpei, a homeless alcoholic and former boxing trainer. Danpei, seeing Joe's talent for boxing, decides to train him."
+    },
+    {
+      "id": "tt12285778",
+      "type": "series",
+      "name": "Super Cub",
+      "poster": "https://cdn.myanimelist.net/images/anime/1776/111172.jpg",
+      "description": "Koguma, a reserved second-year high school student, has nothing—no parents, hobbies, friends, or goals. On her way home one afternoon, she visits a vehicle shop in hopes of acquiring a motor scooter. With only enough money to make ends meet, she is disheartened by the price tags and prepares to turn back. However, as she is about to leave, the shop's owner offers her a pre-owned Honda Super Cub for ten thousand yen. Believing that the motorcycle will help brighten her monotonous world, she accepts the deal. As Koguma journeys through her town on small adventures with her Super Cub, she begins to build irreplaceable friendships and eagerly advances toward her new life.\n\n[Written by MAL Rewrite]"
     },
     {
       "id": "tt5249462",
@@ -60,13 +67,6 @@
       "type": "series",
       "name": "Kino's Journey",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx486-xXUgNOEBuxGs.jpg"
-    },
-    {
-      "id": "tt12285778",
-      "type": "series",
-      "name": "Super Cub",
-      "poster": "https://cdn.myanimelist.net/images/anime/1776/111172.jpg",
-      "description": "Koguma, a reserved second-year high school student, has nothing—no parents, hobbies, friends, or goals. On her way home one afternoon, she visits a vehicle shop in hopes of acquiring a motor scooter. With only enough money to make ends meet, she is disheartened by the price tags and prepares to turn back. However, as she is about to leave, the shop's owner offers her a pre-owned Honda Super Cub for ten thousand yen. Believing that the motorcycle will help brighten her monotonous world, she accepts the deal. As Koguma journeys through her town on small adventures with her Super Cub, she begins to build irreplaceable friendships and eagerly advances toward her new life.\n\n[Written by MAL Rewrite]"
     }
   ]
 }
