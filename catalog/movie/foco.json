@@ -1,0 +1,72 @@
+{
+  "metas": [
+    {
+      "id": "tt0113568",
+      "type": "movie",
+      "name": "Ghost in the Shell",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzljMjA3MTQtMjM1OS00OGJjLWJiYzctZDRiMTk1NWI5YzQ5XkEyXkFqcGc@._V1_SX300.jpg",
+      "description": "A cyborg policewoman and her partner hunt a mysterious and powerful hacker called the Puppet Master."
+    },
+    {
+      "id": "tt27449259",
+      "type": "movie",
+      "name": "Twin Peaks",
+      "poster": "https://imgs.search.brave.com/nbhu2fEgVlVlir2tW7QDspMmlqA-l4Ejpn1qF7jFzCM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1QlpHRmxaVEl6/TkRVdE1qSmlaUzAw/T1dWaUxUazFaREF0/Tm1ReU9ESmlOamMx/WVdJelhrRXlYa0Zx/Y0djQC5qcGc"
+    },
+    {
+      "id": "tt1910272",
+      "type": "series",
+      "name": "Steins;Gate",
+      "poster": "https://cdn.myanimelist.net/images/anime/1935/127974.jpg",
+      "description": "Eccentric scientist Rintarou Okabe has a never-ending thirst for scientific exploration. Together with his ditzy but well-meaning friend Mayuri Shiina and his roommate Itaru Hashida, Okabe founds the Future Gadget Laboratory in the hopes of creating technological innovations that baffle the human psyche. Despite claims of grandeur, the only notable \"gadget\" the trio have created is a microwave that has the mystifying power to turn bananas into green goo.\n\nHowever, when Okabe attends a conference on time travel, he experiences a series of strange events that lead him to believe that there is more to the \"Phone Microwave\" gadget than meets the eye. Apparently able to send text messages into the past using the microwave, Okabe dabbles further with the \"time machine,\" attracting the ire and attention of the mysterious organization SERN.\n\nDue to the novel discovery, Okabe and his friends find themselves in an ever-present danger. As he works to mitigate the damage his invention has caused to the timeline, Okabe fights a battle to not only save his loved ones but also to preserve his degrading sanity.\n\n[Written by MAL Rewrite]"
+    },
+    {
+      "id": "tt0988824",
+      "type": "series",
+      "name": "Naruto: Shippuden",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNTk3MDA1ZjAtNTRhYS00YzNiLTgwOGEtYWRmYTQ3NjA0NTAwXkEyXkFqcGc@._V1_SX300.jpg",
+      "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village."
+    },
+    {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTNjNGU4NTUtYmVjMy00YjRiLTkxMWUtNzZkMDNiYjZhNmViXkEyXkFqcGc@._V1_SX300.jpg",
+      "description": "Rubber-bodied dreamer Monkey D. Luffy gathers an eclectic pirate crew and braves the perilous Grand Line, battling tyrants and monsters to claim the legendary \"One Piece\" and become King of the Pirates."
+    },
+    {
+      "id": "tt0221735",
+      "type": "series",
+      "name": "Cardcaptor Sakura - Clear Card",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTc0OTVhM2YtZDk3YS00ODAzLTgyMWQtMmExNTgyODc4ODBmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "id": "tt0432232",
+      "type": "series",
+      "name": "The Century of the Self",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNWQzZGQ5NGEtN2YyNy00NTZhLWFhM2UtMTI4YjU0ODMxMTkxXkEyXkFqcGc@._V1_SX300.jpg",
+      "description": "A documentary about the rise of psychoanalysis as a powerful means of persuasion for both governments and corporations."
+    },
+    {
+      "id": "tt19500164",
+      "type": "movie",
+      "name": "Nimona",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjIyMmY0MWYtZGRkMC00MjhhLTgwNGUtYWVjZmQ4YjhjZWRmXkEyXkFqcGc@._V1_SX300.jpg",
+      "description": "When a knight in a futuristic medieval world is framed for a crime he didn't commit, the only one who can help him prove his innocence is Nimona -- a mischievous teen who happens to be a shapeshifting creature he's sworn to destroy."
+    },
+    {
+      "id": "tt0495596",
+      "type": "movie",
+      "name": "Tales from Earthsea",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMmI0OWI1OGEtM2Y5Zi00MWViLWE5ZjctMDNlNGE1OWJiZTU1XkEyXkFqcGc@._V1_SX300.jpg",
+      "description": "In a mythical land, a man and a young boy investigate a series of unusual occurrences."
+    },
+    {
+      "id": "tt0102812",
+      "type": "movie",
+      "name": "Roujin Z",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMmFkZjVmMTctMDlmNi00M2Y5LWIwZTktOTk3MDcyNjU1ZjVhXkEyXkFqcGc@._V1_SX300.jpg",
+      "description": "A compassionate young nurse is determined to help an elderly invalid strapped to a revolutionary health care bed but there are unexpected consequences."
+    }
+  ]
+}
