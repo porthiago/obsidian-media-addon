@@ -48,6 +48,16 @@
       "type": "series",
       "id": "para_ver",
       "name": "Para ver"
+    },
+    {
+      "type": "movie",
+      "id": "anger_filmes",
+      "name": "Discovering Anger - Filmes"
+    },
+    {
+      "type": "series",
+      "id": "anger_series",
+      "name": "Discovering Anger - Séries"
     }
   ]
 }
