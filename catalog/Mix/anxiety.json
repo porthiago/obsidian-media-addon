@@ -1,0 +1,23 @@
+{
+  "metas": [
+    {
+      "id": "tt0432232",
+      "type": "series",
+      "name": "The Century of the Self",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNWQzZGQ5NGEtN2YyNy00NTZhLWFhM2UtMTI4YjU0ODMxMTkxXkEyXkFqcGc@._V1_SX300.jpg",
+      "description": "A documentary about the rise of psychoanalysis as a powerful means of persuasion for both governments and corporations."
+    },
+    {
+      "id": "tt11464826",
+      "type": "movie",
+      "name": "The Social Dilemma",
+      "poster": "https://images.metahub.space/poster/small/tt11464826/img"
+    },
+    {
+      "id": "tt2085059",
+      "type": "series",
+      "name": "Black Mirror",
+      "poster": "https://images.metahub.space/poster/small/tt2085059/img"
+    }
+  ]
+}
