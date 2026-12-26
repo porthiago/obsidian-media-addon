@@ -34,6 +34,11 @@
       "type": "Mix",
       "id": "anger",
       "name": "Discovering Anger"
+    },
+    {
+      "type": "Mix",
+      "id": "anxiety",
+      "name": "Anxiety"
     }
   ]
 }
