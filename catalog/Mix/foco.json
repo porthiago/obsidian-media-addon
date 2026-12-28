@@ -1,19 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt27449259",
-      "type": "movie",
-      "name": "Twin Peaks",
-      "poster": "https://imgs.search.brave.com/nbhu2fEgVlVlir2tW7QDspMmlqA-l4Ejpn1qF7jFzCM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1QlpHRmxaVEl6/TkRVdE1qSmlaUzAw/T1dWaUxUazFaREF0/Tm1ReU9ESmlOamMx/WVdJelhrRXlYa0Zx/Y0djQC5qcGc"
-    },
-    {
-      "id": "tt0113568",
-      "type": "movie",
-      "name": "Ghost in the Shell",
-      "poster": "https://m.media-amazon.com/images/M/MV5BNzljMjA3MTQtMjM1OS00OGJjLWJiYzctZDRiMTk1NWI5YzQ5XkEyXkFqcGc@._V1_SX300.jpg",
-      "description": "A cyborg policewoman and her partner hunt a mysterious and powerful hacker called the Puppet Master."
-    },
-    {
       "id": "tt1910272",
       "type": "series",
       "name": "Steins;Gate",
@@ -65,8 +52,22 @@
       "id": "tt0102812",
       "type": "movie",
       "name": "Roujin Z",
-      "poster": "https://m.media-amazon.com/images/M/MV5BMmFkZjVmMTctMDlmNi00M2Y5LWIwZTktOTk3MDcyNjU1ZjVhXkEyXkFqcGc@._V1_SX300.jpg",
+      "poster": "https://images.metahub.space/poster/small/tt0102812/img",
       "description": "A compassionate young nurse is determined to help an elderly invalid strapped to a revolutionary health care bed but there are unexpected consequences."
+    },
+    {
+      "id": "tt0107290",
+      "type": "movie",
+      "name": "Jurassic Park",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_SX300.jpg",
+      "description": "An industrialist invites some experts to visit his theme park of cloned dinosaurs. After a power failure, the creatures run loose, putting everyone's lives, including his grandchildren's, in danger."
+    },
+    {
+      "id": "tt1690397",
+      "type": "series",
+      "name": "Tomorrow's Joe",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjhiZTU3YWYtNDZjMy00MDVmLTgzOWItMDBmNGVkYmVmOWUwXkEyXkFqcGc@._V1_SX300.jpg",
+      "description": "Joe, a teenage orphan living in the slums of the Doya streets, meets Danpei, a homeless alcoholic and former boxing trainer. Danpei, seeing Joe's talent for boxing, decides to train him."
     }
   ]
 }
