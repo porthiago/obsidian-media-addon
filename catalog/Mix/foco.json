@@ -8,6 +8,13 @@
       "description": "Eccentric scientist Rintarou Okabe has a never-ending thirst for scientific exploration. Together with his ditzy but well-meaning friend Mayuri Shiina and his roommate Itaru Hashida, Okabe founds the Future Gadget Laboratory in the hopes of creating technological innovations that baffle the human psyche. Despite claims of grandeur, the only notable \"gadget\" the trio have created is a microwave that has the mystifying power to turn bananas into green goo.\n\nHowever, when Okabe attends a conference on time travel, he experiences a series of strange events that lead him to believe that there is more to the \"Phone Microwave\" gadget than meets the eye. Apparently able to send text messages into the past using the microwave, Okabe dabbles further with the \"time machine,\" attracting the ire and attention of the mysterious organization SERN.\n\nDue to the novel discovery, Okabe and his friends find themselves in an ever-present danger. As he works to mitigate the damage his invention has caused to the timeline, Okabe fights a battle to not only save his loved ones but also to preserve his degrading sanity.\n\n[Written by MAL Rewrite]"
     },
     {
+      "id": "tt0083658",
+      "type": "movie",
+      "name": "Blade Runner",
+      "poster": "https://images.metahub.space/poster/small/tt0083658/img",
+      "description": "A blade runner must pursue and terminate four replicants who stole a ship in space and have returned to Earth to find their creator."
+    },
+    {
       "id": "tt0988824",
       "type": "series",
       "name": "Naruto: Shippuden",
@@ -52,7 +59,7 @@
       "id": "tt0102812",
       "type": "movie",
       "name": "Roujin Z",
-      "poster": "https://images.metahub.space/poster/small/tt0102812/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMmFkZjVmMTctMDlmNi00M2Y5LWIwZTktOTk3MDcyNjU1ZjVhXkEyXkFqcGc@._V1_SX300.jpg",
       "description": "A compassionate young nurse is determined to help an elderly invalid strapped to a revolutionary health care bed but there are unexpected consequences."
     },
     {
@@ -61,13 +68,6 @@
       "name": "Jurassic Park",
       "poster": "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_SX300.jpg",
       "description": "An industrialist invites some experts to visit his theme park of cloned dinosaurs. After a power failure, the creatures run loose, putting everyone's lives, including his grandchildren's, in danger."
-    },
-    {
-      "id": "tt1690397",
-      "type": "series",
-      "name": "Tomorrow's Joe",
-      "poster": "https://m.media-amazon.com/images/M/MV5BYjhiZTU3YWYtNDZjMy00MDVmLTgzOWItMDBmNGVkYmVmOWUwXkEyXkFqcGc@._V1_SX300.jpg",
-      "description": "Joe, a teenage orphan living in the slums of the Doya streets, meets Danpei, a homeless alcoholic and former boxing trainer. Danpei, seeing Joe's talent for boxing, decides to train him."
     }
   ]
 }
