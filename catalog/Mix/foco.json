@@ -15,6 +15,13 @@
       "description": "A blade runner must pursue and terminate four replicants who stole a ship in space and have returned to Earth to find their creator."
     },
     {
+      "id": "tt32550889",
+      "type": "series",
+      "name": "Witch Hat Atelier",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjQ2NGVmNzEtODg3Mi00MmViLTkzNGYtNWExNGEzNmNkOGYwXkEyXkFqcGc@._V1_SX300.jpg",
+      "description": "The series follows a girl named Coco, who dreams of being a witch, but in her world only those born with magical abilities are able to become witches. However, after meeting a witch named Qifrey, Coco's dream begins to come true."
+    },
+    {
       "id": "tt0988824",
       "type": "series",
       "name": "Naruto: Shippuden",
@@ -61,13 +68,6 @@
       "name": "Roujin Z",
       "poster": "https://images.metahub.space/poster/small/tt0102812/img",
       "description": "A compassionate young nurse is determined to help an elderly invalid strapped to a revolutionary health care bed but there are unexpected consequences."
-    },
-    {
-      "id": "tt0107290",
-      "type": "movie",
-      "name": "Jurassic Park",
-      "poster": "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_SX300.jpg",
-      "description": "An industrialist invites some experts to visit his theme park of cloned dinosaurs. After a power failure, the creatures run loose, putting everyone's lives, including his grandchildren's, in danger."
     }
   ]
 }
